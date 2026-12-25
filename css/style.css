@@ -775,3 +775,11 @@ section {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Brand logo images */
+.logo-img { height: 44px; width: auto; display: block; }
+.footer-logo-img { height: 54px; width: auto; display: block; margin-bottom: var(--spacing-xs); }
+@media (max-width: 480px) {
+    .logo-img { height: 36px; }
+}
